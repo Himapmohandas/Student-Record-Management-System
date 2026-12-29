@@ -1,0 +1,13 @@
+ValueError occured: Student name must contain only letters.
+ValueError occured: Marks should be between 0 and 100.
+ValueError occured: Marks should be between 0 and 100.
+ValueError occured: subject name must contain only letters.
+ValueError occured: subject name must contain only letters.
+ValueError occured: Student name must contain only letters.
+ValueError occured: could not convert string to float: 'tt'
+ValueError occured: subject name must contain only letters.
+ValueError occured: Subject name must contain only letters.
+ValueError occured: Student name must contain only letters.
+ValueError occured: could not convert string to float: '88t'
+ValueError occured: Marks should be between 0 and 100.
+ValueError occured: subject name must contain only letters.
